@@ -14,7 +14,8 @@ explicit group policy is added.
 
 ## Development
 
-Run `GRADLE_USER_HOME=/tmp/gradle-home ./gradlew test check`.
+Run `./gradlew test check` using Gradle's default user home (`~/.gradle`),
+respecting an explicit `GRADLE_USER_HOME`.
 
 The contract-kit test loads the built JAR in an isolated classloader. Its local transport fixtures
 prove mapping and rendering behavior only; they do not prove live Telegram acceptance. Live
